@@ -51,6 +51,9 @@
 
 A third party can understand and replicate this module — without the original industrial hardware — using the bundled `sunrise_tactigon_mock` GUI that emulates all wearable inputs.
 
+Part of the Tactigon ecosystem, SUNRISE provides ROS 2 modules for voice, gesture and camera-based human–robot interaction. Its visual workflow interface connects perception, application logic and robot commands using Shapes. Developed within the ARISE programme. Explore Tactigon SHAPE to build visual workflows for ROS 2, IoT and AI applications.
+
+
 ---
 
 ## 2. ARISE Connection
